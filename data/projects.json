@@ -1,0 +1,9 @@
+[
+    {
+        "id": 1,
+        "title": "CLI Tool",
+        "description": "Build a project management system",
+        "due_date": "2027-01-30",
+        "user_id": 1
+    }
+]
